@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <style>
+        .grid-continer {
+  display: grid;
+  align-items: center;
+  justify-content: center;
+}
+
+.calculator-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: repeat(6, 1fr);
+  gap: 1rem;
+  width: 18rem;
+  border: 1px solid black;
+  padding: 1rem;
+  margin: auto;
+  background-color: rgb(128, 120, 120);
+}
+
+.calculator-grid button {
+  cursor: pointer;
+  border: none;
+  font-size: 1.3rem;
+}
+
+.calculator-grid button:hover{
+    background-color: lightgrey;
+}
+
+.calculator-grid button:active {
+    background-color: grey;
+}
+
+textarea {
+  grid-column: span 4;
+  height: 3rem;
+  font-size: 2rem;
+  border: 1px solid black;
+  padding: 0.5rem;
+}
+    </style>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calculator App</title>
+    <link rel="stylesheet" href="question1.css" />
+  </head>
+  <body>
+    <div class="grid-container">
+      <div class="calculator-grid">
+        <textarea type="text" id="input" placeholder="0"></textarea>
+        <button>C</button>
+        <button>DEL</button>
+
+        <button></button>
+        <button>+</button>
+        <button>7</button>
+        <button>8</button>
+        <button>9</button>
+        <button>-</button>
+        <button>4</button>
+        <button>5</button>
+        <button>6</button>
+        <button>*</button>
+        <button>1</button>
+        <button>2</button>
+        <button>3</button>
+        <button>/</button>
+        <button>00</button>
+        <button>0</button>
+        <button>.</button>
+        <button>=</button>
+      </div>
+    </div>
+    <script src="Ques.js">
+ 
+
+    </script>
+  </body>
+</html>
